@@ -89,7 +89,7 @@ figcaption { margin-top: 12px; font-size: 14px; line-height: 20px; color: var(--
 .clients { display: flex; align-items: center; justify-content: space-between; gap: 40px; flex-wrap: wrap; padding-top: 36px; padding-bottom: 36px; }
 .clients > p { max-width: 200px; }
 .logos { display: flex; align-items: center; gap: 56px; flex-wrap: wrap; }
-.logos img { width: auto; filter: grayscale(1); opacity: .85; }
+.logos img { width: auto; }
 
 /* Numbered and ruled items */
 .ruled { border-top: 1px solid var(--ink); padding-top: 20px; }
