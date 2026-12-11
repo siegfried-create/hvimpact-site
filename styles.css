@@ -137,6 +137,11 @@ caption { text-align: left; padding: 18px 16px; font-weight: 600; font-size: 17p
 .compare thead .us { background: var(--navy); color: #fff; }
 .compare td.us { background: var(--tint); color: var(--ink); font-weight: 600; }
 
+/* Projects */
+.projects { border-top: 1px solid var(--line); }
+.project-foot { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; gap: 16px 40px; flex-wrap: wrap; }
+.project-foot p { max-width: 720px; }
+
 /* Pricing callout */
 .callout { margin-top: 64px; background: var(--navy); color: #fff; padding: 48px; display: flex; justify-content: space-between; align-items: center; gap: 40px; flex-wrap: wrap; }
 .callout .serif { font-size: clamp(26px, 2.8vw, 34px); line-height: 1.2; }
