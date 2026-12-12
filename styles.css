@@ -249,3 +249,11 @@ caption { text-align: left; padding: 18px 16px; font-weight: 600; font-size: 17p
 /* Nav CTA label */
 .nav-cta .cta-short { display: none; }
 @media (max-width: 600px) { .nav-cta .cta-long { display: none; } .nav-cta .cta-short { display: inline; } }
+
+/* Project price line */
+.project-price { margin-top: 16px; font-weight: 600; color: var(--clay); font-size: 15px; }
+
+/* Story pull quote (used once client quotes are approved) */
+.story-quote { margin: 24px 0 0; padding-left: 20px; border-left: 3px solid var(--clay); }
+.story-quote p { font-size: 20px; line-height: 1.4; color: var(--ink); }
+.story-quote cite { display: block; margin-top: 10px; font-family: var(--sans); font-style: normal; font-size: 15px; color: var(--muted); }
