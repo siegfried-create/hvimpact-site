@@ -121,7 +121,7 @@ figcaption { margin-top: 12px; font-size: 14px; line-height: 20px; color: var(--
 
 /* Impact band */
 .impact { position: relative; min-height: 560px; display: flex; align-items: flex-end; background: #2B3456; overflow: hidden; }
-.impact > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 35%; }
+.impact > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 20%; }
 .impact .wrap { position: relative; width: 100%; padding-bottom: 56px; }
 .quote-box { background: var(--navy); color: #fff; padding: 40px 44px; max-width: 640px; font-size: clamp(24px, 2.8vw, 36px); line-height: 1.25; }
 
