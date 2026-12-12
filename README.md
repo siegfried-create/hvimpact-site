@@ -24,5 +24,5 @@ then open http://localhost:8000
 
 ## Before launch
 - Client quotes (comments in `index.html` mark where they go)
-- Confirm Top 10 Fix terms, "two openings a month", reply-time promise, month-to-month terms
+- Confirm free-month terms, "two new organizations a month", reply-time promise, 12-month plan with 30 days' notice, published pricing
 - Review `privacy.html` (written for a site with no forms, cookies or analytics)

@@ -234,3 +234,18 @@ caption { text-align: left; padding: 18px 16px; font-weight: 600; font-size: 17p
   .final figure { min-height: 300px; }
   .final-copy { padding: 56px var(--gutter); }
 }
+
+/* Pricing */
+.pricing { margin-top: 64px; }
+.price { font-size: clamp(36px, 4vw, 46px); line-height: 1.1; margin-top: 14px; color: var(--navy); }
+.price span { font-family: var(--sans); font-size: 17px; color: var(--muted); font-weight: 400; }
+.price-over { margin-top: 32px; }
+.price-note { margin-top: 12px; max-width: 720px; }
+
+/* Projects: 2x2 */
+.projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 56px; row-gap: 48px; }
+@media (max-width: 760px) { .projects-grid { grid-template-columns: 1fr; } }
+
+/* Nav CTA label */
+.nav-cta .cta-short { display: none; }
+@media (max-width: 600px) { .nav-cta .cta-long { display: none; } .nav-cta .cta-short { display: inline; } }
